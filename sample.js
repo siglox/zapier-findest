@@ -1,0 +1,16 @@
+// Ejemplo de documento tal como lo devuelve la API (sirve de sample en Zapier).
+module.exports = {
+  id: '312f9bae-58ff-4f7a-839a-0f3f4260c247',
+  filename: 'factura_0457.pdf',
+  final_name: 'Invoice_Iberdrola_2026-10-03.pdf',
+  doc_type: 'Invoice',
+  summary: 'Electricity invoice 0457 from Iberdrola for 84.20 EUR',
+  status: 'uploaded',
+  error: null,
+  provider: 'google',
+  folder_name: 'Invoices',
+  web_link: 'https://drive.google.com/file/d/1AbCdEf/view',
+  source: 'attachment',
+  created_at: '2026-10-03T09:12:44.000Z',
+  updated_at: '2026-10-03T09:13:02.000Z',
+};

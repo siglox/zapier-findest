@@ -1,0 +1,16 @@
+{
+  "name": "findest-zapier",
+  "version": "1.0.0",
+  "description": "Findest for Zapier: get every archived email attachment as a trigger, and send any file to Findest to be classified and filed in Google Drive, OneDrive or Dropbox.",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "repository": { "type": "git", "url": "https://github.com/siglox/zapier-findest.git" },
+  "scripts": {
+    "test": "node --test test/app.test.js",
+    "validate": "zapier-platform validate --without-style"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "zapier-platform-core": "19.4.0" },
+  "devDependencies": { "zapier-platform-cli": "19.4.0" }
+}

@@ -1,0 +1,15 @@
+module.exports = [
+  { key: 'id', label: 'Document ID' },
+  { key: 'filename', label: 'Original file name' },
+  { key: 'final_name', label: 'File name in your cloud' },
+  { key: 'doc_type', label: 'Document type' },
+  { key: 'summary', label: 'Summary' },
+  { key: 'status', label: 'Status' },
+  { key: 'error', label: 'Error' },
+  { key: 'provider', label: 'Cloud (google, onedrive, dropbox)' },
+  { key: 'folder_name', label: 'Folder' },
+  { key: 'web_link', label: 'Link to the file' },
+  { key: 'source', label: 'Source (attachment, message_body, api)' },
+  { key: 'created_at', label: 'Received at', type: 'datetime' },
+  { key: 'updated_at', label: 'Last updated at', type: 'datetime' },
+];
