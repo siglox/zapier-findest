@@ -7,7 +7,7 @@
   "private": true,
   "repository": { "type": "git", "url": "https://github.com/siglox/zapier-findest.git" },
   "scripts": {
-    "test": "node --test test/app.test.js",
+    "test": "node --test",
     "validate": "zapier-platform validate --without-style"
   },
   "engines": { "node": ">=22" },
